@@ -1,8 +1,0 @@
-{
-  "version": "2.6.17",
-  "notes": "EmComm-View 2.6.17: Connect to BBS transmits your BBS callsign from BBS setup. See README.md.",
-  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.17.exe", "sha256": "4a56622b71ceeab8501f77a52ee889efc2f6184e7dece28c51b51b47c46635de",
-  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.17.exe", "sha256": "4a56622b71ceeab8501f77a52ee889efc2f6184e7dece28c51b51b47c46635de" },
-  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.17-linux-arm64", "sha256": "5768744a552a45e9aa94d8b4969f1d7477a4129cc9023303fcdf8590529f8d14" },
-  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.17-linux-armhf", "sha256": "19cd4a31a2239da0ed1c1ec02d2e28afb145504598fca5edbfcaa0aad309c11d" }
-}
