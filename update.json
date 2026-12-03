@@ -1,8 +1,0 @@
-{
-  "version": "2.6.13",
-  "notes": "EmComm-View 2.6.13: Mic-E status, drop unheard stations from the map, UNITS/STATUS tab with station alerts, Settings reordered. See README.md for all changes.",
-  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.13.exe", "sha256": "ea1be452d4d0c65ced1be2945f522cc1eb3513068cfe3a0e8204958df3ef84ab",
-  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.13.exe", "sha256": "ea1be452d4d0c65ced1be2945f522cc1eb3513068cfe3a0e8204958df3ef84ab" },
-  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.13-linux-arm64", "sha256": "10573257187c93b33b9d7bf818119c72cd7a33b40693ba59583f6389f095e773" },
-  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.13-linux-armhf", "sha256": "1f10da467c34aa39e7cceacefe6034927d25dc5ee08a0ebf0527b188254eb2b1" }
-}
