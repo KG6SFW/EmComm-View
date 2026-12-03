@@ -1,0 +1,8 @@
+{
+  "version": "2.6.14",
+  "notes": "EmComm-View 2.6.14: Station Alerts now alert reliably, Map button for each alert station, tab renamed Units/Status. See README.md.",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.14.exe", "sha256": "2e8129ce5bd7c4734148eff5e9748dcc68c8fd1a526c6cf6b0d03c9e44ed7c74",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.14.exe", "sha256": "2e8129ce5bd7c4734148eff5e9748dcc68c8fd1a526c6cf6b0d03c9e44ed7c74" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.14-linux-arm64", "sha256": "ec671d98ec9710bc8c08286d2d6b2ccba9993cee7fd1d61176ff64ba2c258dfb" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.14-linux-armhf", "sha256": "388a6cff2fc75e67990ba6d1b560215be9fb807f05d3e3b129a4f58bba568b55" }
+}
