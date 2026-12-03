@@ -1,0 +1,8 @@
+{
+  "version": "2.6.16",
+  "notes": "EmComm-View 2.6.16: BBS works with LoRa trackers that send only under the station callsign. See README.md.",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.16.exe", "sha256": "b95afc081bdb2ef40f666e01616d7e64b500c7c56aa48d657be0cbe185b7710a",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.16.exe", "sha256": "b95afc081bdb2ef40f666e01616d7e64b500c7c56aa48d657be0cbe185b7710a" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.16-linux-arm64", "sha256": "c5944621bda93be4f05b771a40a3bc1703692248237aacf70fde96717c21296f" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.16-linux-armhf", "sha256": "64307acdd32a2b0ab6f11114bd91a53a0494c2d472c54223368d746ecfdf06fa" }
+}
