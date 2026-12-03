@@ -1,0 +1,8 @@
+{
+  "version": "2.6.15",
+  "notes": "EmComm-View 2.6.15: LoRa APRS tracker setting so the BBS and Winlink work over LoRa. See README.md.",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.15.exe", "sha256": "e0eb02b7e06807946bc7e3e77d31c71cd262c4d14140c98c051efebcfee17189",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.15.exe", "sha256": "e0eb02b7e06807946bc7e3e77d31c71cd262c4d14140c98c051efebcfee17189" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.15-linux-arm64", "sha256": "fe798ae7f38cb5a2c1376766ca0d1ccbf850007ca9d5ecc89022290b3e594fb0" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.15-linux-armhf", "sha256": "131968f5167a7756916135386b2be86f2b4502da384ee201eeec3925cd10a70c" }
+}
