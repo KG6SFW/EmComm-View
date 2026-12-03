@@ -1,0 +1,8 @@
+{
+  "version": "2.6.12",
+  "notes": "EmComm-View 2.6.12",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.12.exe", "sha256": "c50da921b8ff264406c48d33466a169a7d083c7a841255c9bf670880626a3110",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.12.exe", "sha256": "c50da921b8ff264406c48d33466a169a7d083c7a841255c9bf670880626a3110" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.12-linux-arm64", "sha256": "aab795935abe8edaf96b7e5dfc91bef225d834d974e44baea31522bb4f5a93cd" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.12-linux-armhf", "sha256": "8f5b122d279283d5d47bbef1570641349867fb9af96e122a745bf6e28c177a8d" }
+}
