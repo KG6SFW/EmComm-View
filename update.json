@@ -1,8 +1,0 @@
-{
-  "version": "2.6.18",
-  "notes": "EmComm-View 2.6.18: BBS sessions fixed over normal radios, no more BBS reply loops, LB lists public posts. See README.md.",
-  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.18.exe", "sha256": "e558e9b04995c23fdb576c2bda7a6a154cd59c876ff05c31aa44bf3fbcf01a30",
-  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.18.exe", "sha256": "e558e9b04995c23fdb576c2bda7a6a154cd59c876ff05c31aa44bf3fbcf01a30" },
-  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.18-linux-arm64", "sha256": "d832b8f4b381d497e61e370efcf4460d883a0df24a324ad3dd0e4265b4d1f799" },
-  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.18-linux-armhf", "sha256": "4b42708f71731086736043a3ec9011ca82d886fbac9aabeca7cf72dd2b010e7c" }
-}
