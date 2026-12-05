@@ -1,8 +1,0 @@
-{
-  "version": "2.6.29",
-  "notes": "EmComm-View 2.6.29: 51 more forms from the Winlink Express Standard Templates (64 in all). See README.md.",
-  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.29.exe", "sha256": "f36e5d771978892c4cd3c4df68a7bd46366c445725e9b787d06e80e6fab9c821",
-  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.29.exe", "sha256": "f36e5d771978892c4cd3c4df68a7bd46366c445725e9b787d06e80e6fab9c821" },
-  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.29-linux-arm64", "sha256": "f81af86a8d69a2c69f63232060657bab972b1a61b92de672d3f17d75169fca0d" },
-  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.29-linux-armhf", "sha256": "316ffe381062d4980187c2956a17ce56c677bdaaa03f3dd810e47adf5d7d1ad1" }
-}
