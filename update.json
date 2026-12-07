@@ -1,0 +1,8 @@
+{
+  "version": "2.6.36",
+  "notes": "EmComm-View 2.6.36: garbled packets are no longer read as status reports. See README.md.",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.36.exe", "sha256": "85bc35cb0701debdaf698b4fe6a37a1743591c79e8b45b7ce192fa031a8b2385",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.36.exe", "sha256": "85bc35cb0701debdaf698b4fe6a37a1743591c79e8b45b7ce192fa031a8b2385" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.36-linux-arm64", "sha256": "2be6cb44e43f1cf96b3f9039a39969efc3779472815164f9889783e7cccf2f1f" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.36-linux-armhf", "sha256": "ea2b243100cb1f9e44a9669f7377319cb43bc5380bc62002f940ae1c7c923e07" }
+}
