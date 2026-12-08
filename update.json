@@ -1,0 +1,8 @@
+{
+  "version": "2.6.40",
+  "notes": "Radio connection lists every TNC: Mobilinkd TNC4 (USB/Bluetooth COM port or Bluetooth LE), Byonics TinyTrak4 (KISS), and each Kantronics model.",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.40.exe", "sha256": "e63a4f764e33a4cc494f9e955b96fab1fdbec6c3884c1f5851c3d22544bc3912",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.40.exe", "sha256": "e63a4f764e33a4cc494f9e955b96fab1fdbec6c3884c1f5851c3d22544bc3912" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.40-linux-arm64", "sha256": "f39dd42732a097f82a1e17416c648d1956c79d1f1fe0da425c6da23a44468c6d" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.40-linux-armhf", "sha256": "d4dbe4c3436bfa77cc6af1b0c8eac636ab52fafd464a856c73d64b1e863588c0" }
+}
