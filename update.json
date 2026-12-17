@@ -1,0 +1,9 @@
+{
+  "version": "2.6.49",
+  "notes": "Host your own APRS weather station (Weather > My weather station), route favorites, business and place search in Route, End clears the route, larger tablet tabs, and a satellite icon button.",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.49.exe", "sha256": "a910639fe7b0c18e8e6efb72dce719a00aedc58b956bdc25bbeeb1d5968ec2a5",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.49.exe", "sha256": "a910639fe7b0c18e8e6efb72dce719a00aedc58b956bdc25bbeeb1d5968ec2a5" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.49-linux-arm64", "sha256": "a765b3c5d710ad9a4015066526c555fb8d17d2cb847c7603fdc6f46543c2bc53" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.49-linux-armhf", "sha256": "2cf7db636959ec37c1348c188e067e605fe8e01db417c87b19566d9e7cc394c4" },
+  "macos": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.49-macos", "sha256": "c632e0b06bb50c85fc1daf63deecc5ee9a7bf50e83692267951a3e9c36174f4c" }
+}
