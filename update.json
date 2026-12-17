@@ -1,0 +1,9 @@
+{
+  "version": "2.6.48",
+  "notes": "Clearer spoken turn-by-turn directions: road abbreviations are read as full words.",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.48.exe", "sha256": "9fe4fc87f61e4695e2f91526641046856108414d9c42ee48e6cf6a8a51f50fcf",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.48.exe", "sha256": "9fe4fc87f61e4695e2f91526641046856108414d9c42ee48e6cf6a8a51f50fcf" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.48-linux-arm64", "sha256": "42ffb158a59f19c214947afec93903d4c9ad6f6667ce8bf322d027fba7b5cf94" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.48-linux-armhf", "sha256": "37a348b79cac72e083c37e454ab8080e185fcce8182ff24c0d64441524d99239" },
+  "macos": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.48-macos", "sha256": "0cf6a0a5b55af7e33e1a602a5e84948a5c60603217bf1793e65a38eebd50b613" }
+}
