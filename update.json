@@ -1,0 +1,9 @@
+{
+  "version": "2.6.59",
+  "notes": "Edge voices for spoken directions load on more Windows computers.",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.59.exe", "sha256": "b68931a1e43d7189e24bcc799dde08f89d4b7c7a7221d4d64cbc83168aa1958a",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.59.exe", "sha256": "b68931a1e43d7189e24bcc799dde08f89d4b7c7a7221d4d64cbc83168aa1958a" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.59-linux-arm64", "sha256": "95d02ae402bdd3ad214567742a720d35be21686ebeb1a057c86e0dfbb9b562b5" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.59-linux-armhf", "sha256": "721f2cc9267286344546231ed51bf384b6c0fd002fa86be90835ff17335487e3" },
+  "macos": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.59-macos", "sha256": "fb9c537efdec68266dc79c1b45c2d0b864ec72cad58eae5ec1412988c37eb962" }
+}
