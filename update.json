@@ -1,0 +1,9 @@
+{
+  "version": "2.6.64",
+  "notes": "The map radar changes to the NWS radar nearest your station as it moves.",
+  "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.64.exe", "sha256": "c3f9e03a0bb1857d0159e989e7520a096a5b1895efc96500d3b6824d53f92edc",
+  "windows": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/EmComm-View-2.6.64.exe", "sha256": "c3f9e03a0bb1857d0159e989e7520a096a5b1895efc96500d3b6824d53f92edc" },
+  "linux-arm64": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.64-linux-arm64", "sha256": "60ac2a83d0be1103fd01b2bfd9bded7ffdafcaf2dc81dbb31af34e4667f82a18" },
+  "linux-armhf": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.64-linux-armhf", "sha256": "e13a35d056491b10ed9153be36e1d27a7a7396b389c2e139cabc8c5f31372dcc" },
+  "macos": { "url": "https://raw.githubusercontent.com/KG6SFW/EmComm-View/refs/heads/main/emcomm-view-2.6.64-macos", "sha256": "42abb2a9a0be2a1b080ba2ef75f9a8fd5b65d6b6c029a1c5594748cd415fb0cf" }
+}
